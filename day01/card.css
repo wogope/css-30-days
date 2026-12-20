@@ -1,0 +1,83 @@
+#card {
+  display: flex;
+  margin: auto;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #24283b;
+  width: 500px;
+  border-radius: 20px;
+  padding: 20px 0;
+}
+
+/*#around {
+  background-color: #0a0047;
+  width: 500px;
+  border-radius: 20px 20px 0 0px;
+}
+*/
+body {
+  text-shadow: 0 0 1px black;
+  background-color: #1a1b26;
+  color: #c0caf5;
+  accent-color: #7aa2f7;
+  font-family: Inter, sans-serif;
+}
+
+#avatar-img {
+  display: block;
+  width: 200px;
+  margin: 20px auto;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 4px #24283b,
+    0 0 0 7px #7aa2f7;
+}
+
+#bio {
+  width: 400px;
+  text-align: center;
+  margin: 30px 0 0 0;
+}
+
+#name {
+  font-size: 40px;
+  margin: 5px;
+}
+#role {
+  font-size: 14px;
+  margin: 5px;
+}
+
+.tag {
+  border: 0px solid #1a1b26;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background-color: #303240;
+  font-size: 12px;
+}
+
+#tags {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 5px;
+  padding: 0 0;
+  margin: 20 auto;
+  width: fit-content;
+}
+
+button {
+  border: 0;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 17px;
+  background-color: #2d314a;
+  color: #c0caf5;
+  text-shadow: 0 0 1px black;
+}
+
+button:hover {
+  background-color: #565f99;
+  font-weight: bold;
+}

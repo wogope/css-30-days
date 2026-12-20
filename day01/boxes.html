@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      .box,
+      .spans {
+        width: 200px;
+        padding: 20px;
+        border: 10px solid black;
+        margin: 30px;
+        background: lightblue;
+      }
+      .a {
+        box-sizing: content-box;
+      }
+      .b {
+        box-sizing: border-box;
+      }
+      .boxes {
+        display: flex;
+        flex-direction: column;
+      }
+      .span1 {
+        display: inline-block;
+      }
+      .span2 {
+        display: inline;
+      }
+      .span3 {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="boxes">
+      <div class="box a">content-box</div>
+      <div class="box b">border-box</div>
+    </div>
+    <span class="spans span1">span1</span>
+    <span class="spans span2">span2</span>
+    <span class="spans span3">span3</span>
+  </body>
+</html>
