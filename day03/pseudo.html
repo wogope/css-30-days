@@ -1,0 +1,81 @@
+<ul>
+  <li class="item1">1</li>
+  <li class="item2">2</li>
+  <li class="item3">3</li>
+  <li class="item4">4</li>
+  <li class="item5">5</li>
+  <li class="item6">6</li>
+  <li class="item7">7</li>
+  <li class="item8">8</li>
+  <li class="item9">9</li>
+  <li class="item10">10</li>
+</ul>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+<input type="email" required />
+<p></p>
+<blockquote
+  class="quote"
+  cite="https://www.w3schools.com/tags/tag_blockquote.asp"
+>
+  Browsers usually indent elements (look at example below to see how to remove
+  the indentation).
+</blockquote>
+<style>
+  li {
+    padding: 20px;
+    border: 2px solid black;
+  }
+  li:first-child {
+    background-color: red;
+  }
+  li:last-child {
+    background-color: green;
+  }
+  li:nth-child(odd) {
+    background-color: blue;
+  }
+
+  li:nth-child(3n) {
+    background-color: lime;
+  }
+  a:hover {
+    background-color: red;
+  }
+  a:focus-visible {
+    background-color: aliceblue;
+  }
+  a:active {
+    background-color: yellow;
+  }
+  input {
+    background-color: whitesmoke;
+  }
+  input:focus {
+    background-color: darkgoldenrod;
+  }
+  input:invalid {
+    border: 2px solid red;
+  }
+  a::before {
+    content: "&";
+  }
+  a::after {
+    content: "^";
+  }
+  p::after {
+    content: "heading";
+    display: block;
+    margin: auto;
+    width: 200px;
+    height: 50px;
+    background: antiquewhite;
+    text-align: center;
+  }
+  .quote::before {
+    content: '"';
+    font-size: 2rem;
+    color: darkred;
+  }
+</style>
