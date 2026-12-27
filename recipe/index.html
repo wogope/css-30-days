@@ -2,9 +2,15 @@
 <html>
   <head>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header id="header">
+    <header class="header">
       Kitchen
       <nav>
         <a href="#ingredients">Ingredients</a>
@@ -16,14 +22,17 @@
       <article>
         <section class="hero">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjO32MBSnjuWdo_Ax1c4BcCo7WC7lF_03KgjAtidtWqA&s=10"
+            src="https://images.unsplash.com/photo-1733860539734-ca117cc22bd7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="sheet beef pan kebab"
           />
-          <h1>Sheet-Pan Beef Kebab<h1>
-          <p class="description">
-            The quickest, most crowd-pleasing kebab you can make at home is a
-            sheet-pan beef kebab (about 25 minutes total)—seasoned ground beef
-            pressed thin, baked until juicy, and sliced for wraps or plates.
-          </p>
+          <div class="hero-text">
+            <h1>Sheet-Pan Beef Kebab</h1>
+            <p class="description">
+              The quickest, most crowd-pleasing kebab you can make at home is a
+              sheet-pan beef kebab (about 25 minutes total)—seasoned ground beef
+              pressed thin, baked until juicy, and sliced for wraps or plates.
+            </p>
+          </div>
         </section>
 
         <ul class="quick-info">
@@ -68,20 +77,36 @@
             </li>
           </ol>
         </section>
-        
-        <aside id="tips" class="tips"> 
-          <h2>Tips</h2>
-          <ul>
-            <li>Squeeze the grated onion dry so the meat browns instead of steaming.</li>
-            <li>Use 80/20 beef (or add a splash of olive oil) to keep it juicy.</li>
-            <li>Knead for 1–2 minutes until tacky so the strips don't crumble.</li>
-            <li>Watch the broiler closely during the last 1–2 minutes to prevent burning</li>
+
+        <aside id="tips" class="tips">
+          <h2 class="h2-tips">Tips</h2>
+          <ul class="ul-tips">
+            <li>
+              Squeeze the grated onion dry so the meat browns instead of
+              steaming.
+            </li>
+            <li>
+              Use 80/20 beef (or add a splash of olive oil) to keep it juicy.
+            </li>
+            <li>
+              Knead for 1–2 minutes until tacky so the strips don't crumble.
+            </li>
+            <li>
+              Watch the broiler closely during the last 1–2 minutes to prevent
+              burning
+            </li>
             <li>Rest for 5 minutes before serving to lock in the juices.</li>
           </ul>
         </aside>
 
-        <blockquote class="review"> 
-          <p>Quick, juicy, and weeknight-friendly. Skipping skewers cuts prep down to 10 minutes, while a quick broil gives the spiced beef great charred edges. It doesn't replicate true charcoal smoke, but it delivers big kebab flavor with almost zero cleanup. — 4.5 / 5 ★</p>
+        <blockquote class="review">
+          <p class="review-text">
+            Quick, juicy, and weeknight-friendly. Skipping skewers cuts prep
+            down to 10 minutes, while a quick broil gives the spiced beef great
+            charred edges. It doesn't replicate true charcoal smoke, but it
+            delivers big kebab flavor with almost zero cleanup. — 4.5 / 5 ★
+          </p>
+          <p class="name">Marek Boss</p>
         </blockquote>
       </article>
     </main>
