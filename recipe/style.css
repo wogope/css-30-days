@@ -20,6 +20,7 @@ img {
 
   --font-heading: "Playfair Display";
   --font-body: "Inter";
+  --width-article: 70ch;
 }
 
 body {
@@ -43,10 +44,6 @@ article {
 
 section {
   margin-block: 3rem;
-}
-
-a:hover {
-  color: var(--color-accent);
 }
 
 img {
@@ -194,4 +191,60 @@ main {
 .steps,
 .tips {
   scroll-margin-top: 100px;
+}
+
+a {
+  color: var(--color-text);
+  text-decoration: none;
+  padding: 0;
+  position: relative;
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+a::after {
+  content: "";
+  height: 1px;
+  display: block;
+  position: absolute;
+  top: 1.4em;
+  transition:
+    right 0.1s,
+    left 0.1s;
+  left: 50%;
+  right: 50%;
+  background-color: var(--color-bg);
+}
+
+a:hover::after {
+  left: 0;
+  right: 0;
+  background-color: var(--color-accent);
+}
+
+a:focus-visible {
+  outline-color: var(--color-accent);
+  outline-width: 2px;
+  outline-style: solid;
+}
+
+.header {
+  display: flex;
+  padding: 1rem;
+  align-items: center;
+  background-color: var(--color-surface);
+}
+
+.site-name {
+  margin: 0.1rem 0.5rem;
+  padding: 0;
+  line-height: 1;
+}
+
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  width: var(--width-article);
 }
