@@ -237,14 +237,43 @@ a:focus-visible {
   background-color: var(--color-surface);
 }
 
+.header::after {
+  flex-grow: 1;
+  content: "";
+  flex-basis: 0;
+}
+
 .site-name {
-  margin: 0.1rem 0.5rem;
+  flex-basis: 0;
+  margin-block: 0.1rem;
   padding: 0;
   line-height: 1;
+  flex-grow: 1;
 }
 
 nav {
   display: flex;
   justify-content: space-evenly;
-  width: var(--width-article);
+  gap: 5rem;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: baseline;
+}
+
+@media (width <= 670px) {
+  .site-name {
+    margin-right: 3rem;
+  }
+}
+
+@media (width < 515px) {
+  nav {
+    gap: 1rem;
+  }
+  .site-name {
+    margin-right: 1rem;
+  }
 }
