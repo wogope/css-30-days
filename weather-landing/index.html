@@ -1,0 +1,95 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width" />
+  </head>
+  <body>
+    <header>
+      <h1>City Weather Snapshot</h1>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#instructions">How it works</a>
+      </nav>
+      <a href="https://github.com/wogope/fastapi-weather-api" target="_blank"
+        >Github</a
+      >
+    </header>
+    <main>
+      <secion class="hero">
+        <div class="text-block">
+          <h2>Live weather for any city, one request away.</h2>
+          <p>
+            A FastAPI backend that looks up any city, fetches its current
+            weather from Open-Meteo, and saves every result as a timestamped
+            snapshot.
+          </p>
+          <a
+            href="https://github.com/wogope/fastapi-weather-api"
+            target="_blank"
+            >View on Github</a
+          >
+          <a href="https://open-meteo.com/en/docs" target="_blank"
+            >Try the API docs</a
+          >
+        </div>
+
+        <div class="fake-card">
+          <p class="city">Kraków, Poland</p>
+          <p class="temperature">3°C</p>
+          <p class="wind">Wind 14 km/h</p>
+          <p class="snapshot">Snapshot saved · 14:32</p>
+        </div>
+      </secion>
+      <section class="features" id="features">
+        <h2>What it does</h2>
+        <ul class="features-list">
+          <li>
+            Live data. Current temperature and wind speed straight from the
+            Open-Meteo API, with no API key needed.
+          </li>
+          <li>
+            Any city by name. Type a city name and the API finds its coordinates
+            for you with Open-Meteo's geocoding.
+          </li>
+          <li>
+            Every lookup saved. Each result is stored in SQLite with an
+            automatic timestamp, so you build a weather history over time.
+          </li>
+          <li>
+            Clear errors. Unknown city? You get a clean 404 response instead of
+            a crash.
+          </li>
+        </ul>
+      </section>
+      <section class="instructions" id="instructions">
+        <h2>How it works</h2>
+        <ol>
+          <li>
+            Send a city name. Make a POST request with the city in the URL.
+          </li>
+          <li>
+            Find the location. The API turns the name into latitude and
+            longitude.
+          </li>
+          <li>
+            Get the weather. Current conditions come back as JSON and are saved
+            as a snapshot.
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer>
+      <p>Built with FastAPI, SQLModel and Open-Meteo.</p>
+      <a href="https://github.com/wogope/fastapi-weather-api" target="_blank"
+        >Source on github</a
+      >
+    </footer>
+  </body>
+</html>
